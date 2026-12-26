@@ -1,1 +1,24 @@
-
+{
+  "id": "/Tasty_bites4-app/",
+  "name": "Tasty Bites",
+  "short_name": "Tasty Bites",
+  "description": "Tasty Bites Business Accounts",
+  "start_url": "/Tasty_bites4-app/",
+  "scope": "/Tasty_bites4-app/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#e9a0bd",
+  "icons": [
+    {
+      "src": "/Tasty_bites4-app/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/Tasty_bites4-app/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
