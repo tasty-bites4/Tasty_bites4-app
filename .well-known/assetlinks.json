@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.tasty_bites4.twa",
+        "sha256_cert_fingerprints": ["8A:77:A7:FF:47:C4:65:95:11:C0:D1:84:71:B0:3E:26:AF:4E:83:01:80:50:D5:30:6D:65:C9:5C:8E:B6:B2:71"]
+      }
+    }]
