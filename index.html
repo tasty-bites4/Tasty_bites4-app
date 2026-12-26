@@ -496,5 +496,11 @@ $('logoutBtn').addEventListener('click',async()=>{stopPresenceTracking();await s
 supabase.auth.onAuthStateChange((_event,session)=>{if(!session){stopPresenceTracking();profile=null;currentUser=null;showLogin();}});
 startApp();
 </script>
-</body>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/Tasty_bites4-app/sw.js");
+  });
+}
+</script></body>
 </html>
